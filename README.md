@@ -30,12 +30,12 @@ Every hyperlink is printed right next to its text as `text (url)`, so nothing di
 
 **5. Every word untouched.**
 No summaries. No AI rewrites. No missing paragraphs.
-All 235 essays — verbatim, start to finish, 1,393 pages.
+All 235 essays — verbatim, start to finish, 1,398 pages.
 
 ---
 
 ## Download
 
-**[Download Paul Graham’s Essays Collection (PDF, 11.9 MB)](https://github.com/Azamat-Raximov/paul-graham-essays/releases/download/v1.0/Paul-Grahams-Essays-Collection.pdf)**
+**[Download Paul Graham’s Essays Collection (PDF, 12.0 MB)](https://github.com/Azamat-Raximov/paul-graham-essays/releases/download/v1.0/Paul-Grahams-Essays-Collection.pdf)**
 
 Or browse the [Releases](https://github.com/Azamat-Raximov/paul-graham-essays/releases/latest) page.
